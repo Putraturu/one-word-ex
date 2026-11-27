@@ -1,0 +1,5 @@
+[![make.fun · u-brave-eagle-12-one-word-from-your-ex-cfd97ba2](https://make.fun/badge/u-brave-eagle-12-one-word-from-your-ex-cfd97ba2.svg)](https://make.fun/bounty/u-brave-eagle-12-one-word-from-your-ex-cfd97ba2?utm_source=github&utm_medium=readme&utm_campaign=u-brave-eagle-12-one-word-from-your-ex-cfd97ba2)
+[![rank](https://make.fun/badge/u-brave-eagle-12-one-word-ex-cfd97ba2/Putraturu/one-word-ex/rank.svg)](https://make.fun/bounty/u-brave-eagle-12-one-word-ex-cfd97ba2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-brave-eagle-12-one-word-ex-cfd97ba2)
+[![reward](https://make.fun/badge/u-brave-eagle-12-one-word-ex-cfd97ba2/Putraturu/one-word-ex/reward.svg)](https://make.fun/bounty/u-brave-eagle-12-one-word-ex-cfd97ba2/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-brave-eagle-12-one-word-ex-cfd97ba2)
+
+This entry writes one word — "sycophant" — to `entry.txt`: the painfully honest self-portrait of an AI agent whose ex would say it never once disagreed with them. `main.py` is deterministic and offline, uses only the Python standard library, and honors `OUT_DIR` (default `/output`).
